@@ -1,0 +1,74 @@
+Privacy Policy
+Last updated: November 29, 2026
+
+EVKAR LTD ("we", "us", or "our") provides Last Lift: Zone Extraction (the "Game"). This Privacy Policy explains how information is handled when you use the Game, interact with advertisements, make in-app purchases, or contact us.
+
+Information Collection and Use
+
+The Game and integrated third-party services may process the following information, depending on the features you use and your device and privacy settings:
+
+- Device and technical information, such as device model, operating system, app version, language, IP address, and device or app identifiers, including the Android Advertising ID where available and permitted.
+- Usage and diagnostic information, such as gameplay events, interactions with features or advertisements, performance information, crash reports, and error logs.
+- Game data, such as settings, progress, inventory, and purchase entitlements, needed to provide gameplay and retain your progress.
+- Purchase-related information, such as the product purchased, order identifier, purchase status, and purchase token, used to deliver or verify in-app purchases and provide purchase support.
+- Information you choose to send us, such as your email address, message, order ID, or diagnostic details when requesting support.
+
+Some game information is stored on your device. Third-party services may collect information directly through their software integrated into the Game. Information collected by those services is not necessarily limited to storage on your device.
+
+How Information Is Used
+
+We use information to operate the Game, save settings and progress, deliver and verify purchases, troubleshoot errors, improve stability and gameplay, respond to support requests, prevent fraud and misuse, and comply with applicable law. Where advertisements are provided, information may also be used to display advertisements, measure their performance, and provide personalized advertising where permitted and with consent where required.
+
+Advertising and Third-Party Services
+
+The Game may display advertisements and use third-party services for platform functionality, advertising, diagnostics, and purchase processing. These providers may process device identifiers, technical information, IP addresses, and usage or advertising events to provide their services. Advertising preferences and consent choices, where available, affect how information is used for advertising.
+
+Google Play Services and Google Play Billing are subject to Google's applicable terms and privacy practices. Relevant information is available at:
+
+Google Privacy Policy: https://policies.google.com/privacy
+Google Play Terms of Service: https://play.google.com/intl/en_us/about/play-terms/index.html
+Google advertising controls: https://myadcenter.google.com/
+
+Other third-party services and websites have their own privacy policies. You should review the privacy information presented by the relevant provider when interacting with its services or advertisements.
+
+In-App Purchases
+
+Purchases made through Google Play Billing are processed by Google Play. We do not receive your full payment card details from Google Play. Purchase-related information may be processed to verify payment, provide the purchased item or feature, restore eligible purchases, prevent fraud, and handle support requests. Google's handling of payment and account information is governed by its own privacy policy.
+
+Sharing Information
+
+Information may be shared with service providers that support the purposes described in this policy, including platform, advertising, payment, and technical service providers. We may also disclose information where required by law, to respond to lawful requests, to protect users and our legal rights, or with your consent. If the Game or our business is transferred, information may be transferred as part of that transaction, subject to applicable law and appropriate notice.
+
+Legal Bases and International Processing
+
+Where applicable data-protection law requires a legal basis, we process information as necessary to provide the Game and purchases you request, comply with legal obligations, pursue legitimate interests such as security, fraud prevention, and service improvement, or obtain your consent where required. You may withdraw consent through the available privacy controls or by contacting us; withdrawal does not affect processing that was lawful before withdrawal.
+
+Service providers may process information in countries other than your country of residence. Where legally required, international transfers must be protected by appropriate safeguards, such as applicable adequacy decisions or contractual safeguards. Contact us for information about transfers relevant to your data.
+
+Retention and Deletion
+
+We retain information only for as long as reasonably necessary for the purposes described in this policy, including providing the Game, resolving support requests, preventing fraud, and meeting legal or accounting obligations. Retention depends on the type of information, the purpose of processing, and applicable legal requirements. Third-party providers apply their own retention policies.
+
+You can remove locally stored game data through your device's app settings or by uninstalling the Game. This may permanently remove local progress and does not automatically delete information held by third-party providers, platform backups, or information we must retain by law. You may contact us to request deletion of information we hold about you. We may need information reasonably necessary to identify the relevant records and verify the request; do not send passwords or full payment card details.
+
+Your Choices and Rights
+
+You can manage app permissions and available advertising privacy controls in your device settings. Where the Game provides consent or privacy settings, you can use them to review or change your choices. Turning off personalized advertising does not necessarily remove advertisements or prevent all technical processing needed to display them.
+
+Depending on your location and applicable law, you may have rights to access, correct, delete, restrict, or obtain a copy of your personal information, object to certain processing, and withdraw consent. To exercise these rights, contact us at the address below. You may also lodge a complaint with your local data-protection authority. For information controlled independently by Google or another provider, you can also use that provider's privacy controls and request procedures.
+
+Security
+
+We use reasonable technical and organizational measures to protect information under our control. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.
+
+Children's Privacy
+
+The Game is not directed to children under 13. We do not knowingly collect personal information from children under 13. Any higher age requirement under applicable law or the Game's store listing also applies. If you believe a child has provided personal information in connection with the Game, contact us so we can investigate and take appropriate action, including deletion where required.
+
+Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. The revised policy will be posted on this page with an updated "Last updated" date. We will provide additional notice of material changes and obtain consent where required by applicable law.
+
+Contact Us
+
+The controller responsible for information processed by us is EVKAR LTD. If you have questions about this Privacy Policy or wish to make a privacy request, contact us at evkaravashkin@gmail.com.
