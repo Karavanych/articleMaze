@@ -1,0 +1,73 @@
+Privacy Policy
+Last updated: December 26, 2026
+
+EVKAR LTD ("we", "us", or "our"), publishing as Evkar games, provides Cube Blast (the "Game"). This policy explains what information the Game uses, why it is used, and how to contact us about your data.
+
+Game Progress
+
+The Game uses your settings, level progress, rewards, and remaining boosters to let you continue playing. You can clear local game data through your device's app settings. Doing so may permanently erase your progress.
+
+Information Collected and Shared
+
+The Game and its integrated services may collect and share the following information with third parties. The data involved depends on the features you use, your region, your age, and your privacy choices.
+
+- User IDs help the Game and its providers recognize a user and deliver game features.
+- Device or other identifiers and approximate location may be used to run the Game, analyze usage, deliver and measure ads, prevent fraud, maintain security, and meet compliance obligations. Examples include the Android Advertising ID, where available, and a region inferred from an IP address.
+- App interactions and other actions, such as starting a level or using a booster, may be used for analytics, advertising or marketing, fraud prevention, security, and compliance.
+- Purchase history may be used to deliver paid features, analyze purchases, and measure marketing campaigns.
+- Crash logs, diagnostics, and other performance data help us keep the Game running, analyze technical problems, monitor ad performance, prevent fraud, and meet security and compliance needs.
+
+Advertising and Your Choices
+
+The Game displays ads. Advertising providers may use device identifiers and other information described above to select ads, limit how often they appear, and measure results. Where required, we seek consent before using information for personalized ads. You can review any choices available in the Game's privacy controls and manage your advertising ID in Android settings where supported. You may continue to see contextual ads after limiting personalization.
+
+Purchases and Support
+
+Google Play processes purchases made through Google Play Billing. The Game uses purchase details such as the product ID and transaction status to deliver the item or feature you selected and check whether you own it. Google handles your payment card details.
+
+If you email us, we receive your email address and the information you choose to provide, such as an order ID, screenshots, or a description of a problem. We use this information to respond, investigate issues, and resolve purchase or privacy requests. Please keep passwords and full payment card details out of support messages.
+
+Who Receives Information
+
+We use Google Play Services and Google Play Billing for platform features and purchases. Advertising services such as Google AdMob may receive information directly through software integrated into the Game. Advertising and analytics partners may process identifiers, approximate location, app activity, purchase history, and performance information for the purposes listed above. A provider may act on our behalf or determine its own purposes under its privacy policy.
+
+Google Privacy Policy
+https://policies.google.com/privacy
+
+How Google uses information from apps that use its services
+https://policies.google.com/technologies/partner-sites
+
+Google advertising controls
+https://myadcenter.google.com/
+
+If you visit another app or website through an ad, its own privacy practices apply. We may disclose information where required by law or as necessary to investigate fraud, protect users, or enforce our rights.
+
+Legal Bases and International Transfers
+
+Where a legal basis is required, we rely on performance of our agreement with you to provide the Game and deliver purchases, legitimate interests in maintaining a reliable Game and responding to support requests, legal obligations for required records, and consent where required for advertising. You can withdraw consent through the available privacy controls or by contacting us. Withdrawal applies to future processing.
+
+Providers may process information outside your country. Where required by law, we use safeguards such as adequacy decisions or standard contractual clauses for international transfers. Contact us for details about the safeguards that apply to your information.
+
+Retention, Security, and Deletion
+
+Local data remains on your device until cleared or removed. Uninstalling the Game may leave copies in device backups and purchase records in Google Play. We keep support correspondence for as long as necessary to resolve the issue and any related dispute. We retain transaction records for the period required by applicable accounting and tax laws. Service providers apply their own retention periods to information they control.
+
+We limit access to information under our control to those who need it for the purposes described above. The Game encrypts data in transit. No method of storage or transmission guarantees complete security.
+
+Clearing local progress or deleting an advertising ID affects your device. Records that advertising services have already received may remain with those services under their retention policies. To request access to or deletion of information we hold, email us with the name of the Game and enough detail to locate the relevant records. We may need to verify your identity. We will delete information where required by law and explain any legal reason for retaining records. For data controlled independently by Google, you can use https://myaccount.google.com/.
+
+Your Privacy Rights
+
+Depending on where you live, you may request access, correction, deletion, portability, or restriction of your personal data. You may also object to certain uses of your data, including direct marketing, and complain to your local data protection authority. Contact us using the address below to exercise these rights.
+
+Children's Privacy
+
+If you are a parent or guardian and believe that a child has provided personal information without the consent required by law, please contact us. We will investigate and take appropriate steps to remove information collected unlawfully. Parents and guardians can also manage advertising and purchase permissions through their device and Google account settings.
+
+Changes to This Privacy Policy
+
+We will post revisions on this page and update the date above. We will give additional notice and request consent for changes where required by law.
+
+Contact Us
+
+EVKAR LTD is responsible for the personal data we process. For privacy questions or requests, email evkaravashkin@gmail.com. For gameplay or purchase support, email e.karavashkin@gmail.com.
