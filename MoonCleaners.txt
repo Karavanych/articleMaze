@@ -1,0 +1,60 @@
+Privacy Policy
+Last updated: December 26, 2026
+
+EVKAR LTD ("we", "us", or "our"), publishing as Evkar games, provides Moon Cleaners: Space Sweepers (the "Game"). This policy explains what information the Game uses, why it is used, and how to contact us about your data.
+
+Game Data
+
+The Game uses your settings, the areas of the Moon you have cleared, the dust in your container, your in-game balance, and your tool and storage upgrades to remember your choices and let you continue playing. You can clear local game data in your device's app settings. Doing so may permanently erase your progress.
+
+Advertising and Device Identifiers
+
+The Game displays ads. Advertising services integrated into the Game may collect device or other identifiers, including the Android Advertising ID when available, for advertising or marketing. They may use these identifiers to select ads, limit how often you see an ad, and measure ad performance. Where required by law, we ask for consent before processing data for personalized advertising.
+
+You can manage or delete your advertising ID in your Android privacy settings where supported. You can also change your choices through any privacy controls offered in the Game. Limiting ad personalization may still allow ads based on the content you are viewing.
+
+Purchases and Support
+
+Google Play processes purchases made through Google Play Billing. The Game uses purchase details such as the product ID and transaction status to deliver the item or feature you selected and check whether you own it. Google handles your payment card details.
+
+If you email us, we receive your email address and the information you choose to provide, such as an order ID, screenshots, or a description of a problem. We use this information to respond, investigate issues, and resolve purchase or privacy requests. Please keep passwords and full payment card details out of support messages.
+
+Diagnostics
+
+When an error occurs, diagnostic services may process technical details such as your IP address, device model, operating system, app version, configuration, and the time of the error. These details help us reproduce the error and fix the problem.
+
+Service Providers and Disclosure
+
+Providers that help us operate the Game, display and measure ads, diagnose errors, or process purchases may handle the information needed for those tasks. Google Play and Google Play Services also process information under Google's privacy policy at https://policies.google.com/privacy. If you follow an ad to another website or app, that provider's privacy practices apply there.
+
+We may disclose information when required by law or when necessary to protect users, investigate fraud, or enforce our rights.
+
+Legal Bases and International Transfers
+
+Where a legal basis is required, we rely on performance of our agreement with you to provide the Game and deliver purchases, legitimate interests in maintaining a reliable Game and responding to support requests, legal obligations for required records, and consent where required for advertising. You can withdraw consent through the available privacy controls or by contacting us. Withdrawal applies to future processing.
+
+Providers may process information outside your country. Where required by law, we use safeguards such as adequacy decisions or standard contractual clauses for international transfers. Contact us for details about the safeguards that apply to your information.
+
+Retention, Security, and Deletion
+
+Local data remains on your device until cleared or removed. Uninstalling the Game may leave copies in device backups and purchase records in Google Play. We keep support correspondence for as long as necessary to resolve the issue and any related dispute. We retain transaction records for the period required by applicable accounting and tax laws. Service providers apply their own retention periods to information they control.
+
+We limit access to information under our control to those who need it for the purposes described above. Some data may travel over an unencrypted connection. No method of storage or transmission guarantees complete security.
+
+Clearing local progress or deleting an advertising ID affects your device. Records that advertising services have already received may remain with those services under their retention policies. To request access to or deletion of information we hold, email us with the name of the Game and enough detail to locate the relevant records. We may need to verify your identity. We will delete information where required by law and explain any legal reason for retaining records. For data controlled independently by Google, you can use https://myaccount.google.com/.
+
+Your Privacy Rights
+
+Depending on where you live, you may request access, correction, deletion, portability, or restriction of your personal data. You may also object to certain uses of your data, including direct marketing, and complain to your local data protection authority. Contact us using the address below to exercise these rights.
+
+Children's Privacy
+
+If you are a parent or guardian and believe that a child has provided personal information without the consent required by law, please contact us. We will investigate and take appropriate steps to remove information collected unlawfully. Parents and guardians can also manage advertising and purchase permissions through their device and Google account settings.
+
+Changes to This Privacy Policy
+
+We will post revisions on this page and update the date above. We will give additional notice and request consent for changes where required by law.
+
+Contact Us
+
+EVKAR LTD is responsible for the personal data we process. For privacy questions or requests, email evkaravashkin@gmail.com. For gameplay or purchase support, email muntyanu.a@gmail.com.
