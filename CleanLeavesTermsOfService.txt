@@ -1,0 +1,59 @@
+Terms of Service
+Last updated: December 26, 2026
+
+These Terms of Service ("Terms") govern your use of Clean Leaves: Obby’s Yard ASMR (the "Game"), provided by EVKAR LTD ("we", "us", or "our") under the name Evkar games. By installing or playing the Game, you agree to these Terms. If you disagree, please stop using the Game.
+
+Eligibility
+
+You must meet the age requirements that apply to the Game and your store account. If you are too young to accept these Terms independently under local law, ask your parent or legal guardian to review and accept them for you. Obtain permission for purchases whenever required.
+
+License to Use the Game
+
+We grant you a limited, personal, non-exclusive, non-transferable license to play the Game for your own non-commercial entertainment. We or our licensors own the Game, including its code, artwork, sounds, and characters. You may copy, modify, distribute, or reverse engineer the Game only as permitted by law or with our written permission.
+
+Game Progress and Virtual Items
+
+As you clean yards and collect leaves, you can earn coins, upgrade equipment, and unlock helpers. Virtual items and currency are for use within the Game only. They cannot be sold, transferred to other players, or exchanged for real money outside the Game, except where required by law.
+
+Clearing app data, uninstalling the Game, or switching devices may erase locally saved progress, including coins and upgrades. Restoring an eligible purchase does not necessarily restore a saved game.
+
+Advertising
+
+The Game displays third-party ads. If you choose to watch an ad for a reward, the offer describes what you must do to earn it. Ad availability may vary. If you buy an option to remove ads, its description specifies which ads it covers. Third-party websites and services linked from ads have their own terms and privacy practices.
+
+In-App Purchases
+
+The Game offers optional purchases. Review the price, contents, and duration of an offer before confirming it. A temporary tool rental expires according to the timer described in the offer. A consumable item is spent when used. You must have permission to use the payment method you select.
+
+Purchases through Google Play Billing are also subject to Google Play's terms at https://play.google.com/intl/en_us/about/play-terms/index.html.
+
+If you reinstall the Game or switch devices, sign in with the Google account used for the original purchase to recover eligible non-consumable purchases where supported. If you paid for an item and it is missing, contact us with your Google Play order ID and a description of the issue. Keep your passwords and full payment card details private.
+
+Refunds
+
+You can request a refund through Google Play or contact us for help. Eligibility depends on the purchase, Google Play's refund policies, and applicable consumer law. See https://support.google.com/googleplay/answer/2479637?hl=en for details. If a payment is refunded or reversed, we may remove the corresponding item or feature as permitted by law. Uninstalling the Game does not initiate a refund.
+
+Acceptable Use
+
+You agree to respect the rights of others and comply with applicable law. You may not disrupt the Game's services, access other people's data without permission, bypass payment checks, or use cheats or exploits to obtain unauthorized rewards, purchases, or upgrades.
+
+Updates and Availability
+
+We may change the Game's content, equipment balance, offers, and features. Some features require a compatible device, an internet connection, or an updated version. We may restrict access for a serious breach of these Terms or discontinue services. Where reasonably practicable, we will give advance notice of changes that materially affect paid features. Your rights regarding paid content remain subject to applicable consumer law.
+
+Warranties and Liability
+
+We cannot guarantee uninterrupted or error-free operation. To the extent permitted by law, EVKAR LTD excludes liability for indirect or consequential losses arising from the use or unavailability of the Game. These Terms preserve all mandatory consumer rights, including applicable rights to refunds and remedies for faulty digital content, and all liability that the law prohibits us from limiting.
+
+Privacy
+
+For details about how we handle information, see the Clean Leaves: Obby’s Yard ASMR Privacy Policy at
+https://raw.githubusercontent.com/Karavanych/articleMaze/master/CleanLeaves.txt
+
+Changes to These Terms
+
+We may revise these Terms by posting an updated version on this page with a new date. We will give reasonable notice of material changes and obtain consent where required by law. If you disagree with the revised Terms, you may stop using the Game and contact us about any outstanding purchases.
+
+Contact Us
+
+For gameplay and purchase support, email muntyanu.a@gmail.com. For questions about these Terms, contact EVKAR LTD at evkaravashkin@gmail.com.
